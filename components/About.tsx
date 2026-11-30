@@ -45,7 +45,7 @@ export default function About() {
             <p className="text-sm md:text-base">Students Trained</p>
           </div>
           <div className="bg-[var(--primary-blue)] text-white p-6 rounded-xl text-center shadow-lg">
-            <h4 className="text-3xl md:text-4xl font-bold text-[var(--primary-yellow)] mb-2">10+</h4>
+            <h4 className="text-3xl md:text-4xl font-bold text-[var(--primary-yellow)] mb-2">30+</h4>
             <p className="text-sm md:text-base">Expert Faculty</p>
           </div>
           <div className="bg-[var(--primary-blue)] text-white p-6 rounded-xl text-center shadow-lg">
