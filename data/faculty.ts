@@ -1,6 +1,6 @@
 export const facultyData = {
   science: [
-    { name: "Vaibhav Baadkar", location: "Bangalore", image: "/Vaibhavvc.png" },
+    { name: "Vaibhav Baadkar", location: "Bangalore", image: "/Vaibhavv.png" },
     { name: "Sandeep Shenoy", location: "Mangalore", image: "/Sandeep.png" },
     { name: "Venugopal C B", location: "Bangalore", image: "/Venugopal.png" },
     { name: "Lakshmiprasad Nayak", location: "Bangalore", image: "/Lakshmiprasad.png" },
