@@ -8,12 +8,12 @@ export const facultyData = {
     { name: "Pradeep", location: "Shimoga", image: "/Pradeep.png" }, // ಹೊಸದಾಗಿ ಸೇರಿಸಲಾಗಿದೆ
   ],
   maths: [
-    { name: "Ganesh Ananth Bhatt", location: "Bangalore", image: "/Ananth.png" },
+    { name: "Ganesh Ananth Bhatt", location: "Bangalore", image: "/Ananthh.png" },
     { name: "Adarsh Hegde", location: "Mangalore", image: "/Adarsh.png" },
     { name: "Dr. Krishna", location: "Bangalore", image: "/Krishna.png" },
     { name: "Harish", location: "Bangalore", image: "/Harish.png" }, // ಹೊಸದಾಗಿ ಸೇರಿಸಲಾಗಿದೆ
   ],
   social: [
-    { name: "Santhosh Gowda", location: "Bangalore", subject: "Social & English Grammar", image: "/Santhosh.png" },
+    { name: "Santhosh Gowda", location: "Bangalore", subject: "Social & English Grammar", image: "/Santhoshh.png" },
   ]
 };
